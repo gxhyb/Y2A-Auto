@@ -1534,7 +1534,7 @@ def _build_partition_metadata(
     if not primary_title:
         primary_title = normalized_title_translated or normalized_title_original
     if not primary_description:
-        primary_description = normalized_description_translated or normalized_description_original
+        primary_description = normalized_description_translated
 
     if not normalized_title_translated and primary_title and normalized_title_original and primary_title != normalized_title_original:
         normalized_title_translated = primary_title
